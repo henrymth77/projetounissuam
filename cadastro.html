@@ -240,7 +240,7 @@ function buscarCEP(cep) {
   statusCEP.style.display = "block";
   statusCEP.textContent = "Buscando endereço...";
 
-  fetch(https://viacep.com.br/ws/${cep}/json/)
+  fetch(`https://viacep.com.br/ws/${cep}/json/`)
     .then(res => {
       if (!res.ok) throw new Error("Erro ao consultar o CEP");
       return res.json();
